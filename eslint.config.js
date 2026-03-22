@@ -1,14 +1,16 @@
-import js from "@eslint/js";
-import globals from "globals";
-import tseslint from "typescript-eslint";
+const js = require("@eslint/js");
+const globals = require("globals");
+const tseslint = require("typescript-eslint");
 
-export default [
+module.exports = [
   {
     ignores: [
       "dist/**",
       "dist-electron/**",
       "src/renderer/dist/**",
       "src/renderer/dist-electron/**",
+      "eslint.config.js",
+      "postcss.config.js",
       "release/**",
       "coverage/**",
       "node_modules/**"

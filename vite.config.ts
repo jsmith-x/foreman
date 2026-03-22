@@ -15,6 +15,7 @@ export default defineConfig({
             outDir: resolve(__dirname, "dist-electron"),
             emptyOutDir: true,
             rollupOptions: {
+              external: ["better-sqlite3"],
               output: {
                 entryFileNames: "main.js"
               }
@@ -29,6 +30,7 @@ export default defineConfig({
             outDir: resolve(__dirname, "dist-electron"),
             emptyOutDir: false,
             rollupOptions: {
+              external: ["better-sqlite3"],
               output: {
                 entryFileNames: "preload.js"
               }
