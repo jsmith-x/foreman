@@ -1,0 +1,4 @@
+interface:
+  display_name: "Devtool Kanban"
+  short_description: "Work with markdown kanban cards in .devtool folders"
+  default_prompt: "Use $devtool-kanban to inspect or update markdown kanban cards in this repository."

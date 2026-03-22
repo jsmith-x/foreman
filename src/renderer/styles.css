@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #08111f;
+  --color-night: #0d1728;
+  --color-panel: #10233b;
+  --color-panel-soft: #163151;
+  --color-line: #274a70;
+  --color-mist: #9fb5cc;
+  --color-signal: #f97316;
+  --color-mint: #7dd3a5;
+  --color-alert: #fda4af;
+  --shadow-glow: 0 24px 80px rgba(8, 17, 31, 0.35);
+  --font-sans: "Space Grotesk", "Avenir Next", "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", "ui-monospace", "monospace";
+}
+
+:root {
+  color: #eff6ff;
+  background:
+    radial-gradient(circle at top left, rgba(249, 115, 22, 0.18), transparent 28%),
+    radial-gradient(circle at right, rgba(34, 197, 94, 0.12), transparent 24%),
+    linear-gradient(180deg, #0b1527 0%, #08111f 55%, #060d17 100%);
+  font-family: "Space Grotesk", "Avenir Next", "Segoe UI", sans-serif;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+@layer components {
+  .panel {
+    @apply rounded-3xl border border-line/70 bg-panel/80 shadow-glow backdrop-blur;
+  }
+
+  .panel-soft {
+    @apply rounded-3xl border border-line/50 bg-panel-soft/70 backdrop-blur;
+  }
+
+  .chip {
+    @apply inline-flex items-center rounded-full border border-line/70 bg-night/80 px-3 py-1 text-xs font-semibold uppercase tracking-[0.18em] text-mist;
+  }
+}

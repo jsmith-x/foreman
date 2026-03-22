@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find /home/j/code/foreman -type f \\\\\\(-name *.ts -o -name *.tsx -o -name *.js -o -name package.json -o -name *.yml \\\\\\))"
+    ]
+  }
+}
